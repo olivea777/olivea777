@@ -124,6 +124,7 @@ Please ensure your code is clean, documented, and tested before submitting.
 
 *"Infrastructure is not the end goal — reliability is."*
 
-![Profile Views](https://komarev.com/ghpvc/?username=olivea777&color=7ec8e3&style=flat-square&label=Profile+Views)
+### 👁️ Visitor's Count
+![Visitor Count](https://count.getloli.com/get/@:olivea777?theme=rule34)
 
 </div>
