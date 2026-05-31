@@ -20,6 +20,7 @@
 name        : Grace Olivia
 role        : DevOps Engineer | Software Engineer | Network Engineer
 github      : github.com/olivea777
+Location    : Tulungagung, East Java, Indonesia
 experience  : 7 Years
 focus       :
   - Infrastructure automation & container orchestration
@@ -80,7 +81,7 @@ currently   : Open to collaboration & exciting opportunities
 [![Grace's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=olivea777&theme=tokyo-night&hide_border=true&area=true&color=7ec8e3&line=7ec8e3&point=ffffff)](https://github.com/olivea777)
 
 </div>
-
+<!-- 
 ---
 
 ## 🏆 GitHub Trophies
@@ -89,7 +90,7 @@ currently   : Open to collaboration & exciting opportunities
 
 [![trophy](https://github-profile-trophy.vercel.app/?username=olivea777&theme=tokyonight&no-frame=true&row=1&column=7)](https://github.com/olivea777)
 
-</div>
+</div> -->
 
 ---
 
